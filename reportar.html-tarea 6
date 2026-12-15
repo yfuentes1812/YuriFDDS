@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar Rescate | Sistema de Control de Rescate y Adopción</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="contenedor header-contenido">
+            <div class="marca">
+                <img src="assets/img/logo-refugio.png" alt="Logotipo del Sistema de Control de Rescate y Adopción" class="marca-logo" width="56" height="56">
+                <div>
+                    <h1 class="marca-titulo">Sistema de Control de Rescate y Adopción</h1>
+                    <p class="marca-subtitulo">Registro de nuevos ingresos y emergencias</p>
+                </div>
+            </div>
+
+            <nav aria-label="Menú principal">
+                <ul class="nav-lista">
+                    <li><a href="index.html" class="nav-enlace">Inicio (Dashboard)</a></li>
+                    <li><a href="reportar.html" class="nav-enlace activo" aria-current="page">Reportar Rescate</a></li>
+                    <li><a href="rescates.html" class="nav-enlace">Listado de Rescates</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-contenido">
+        <div class="contenedor">
+            
+                <article class="ui-card ui-form">
+                    <h2 id="titulo-formulario" class="titulo-formulario">Registro de animales afectados</h2>
+                    
+                    <p class="seccion-descripcion">Complete todos los campos obligatorios para abrir el expediente clínico del caso.</p>
+                    <form action="rescates.html" method="get">
+                        <div class="ui-form-grupo">
+                            <label for="titulo-caso" class="ui-label">Título del caso o nombre provisional:</label>
+                            <input type="text" id="titulo-caso" name="titulo_caso" class="ui-input" placeholder="Ej. Cachorro hallado en Av. Universitaria / Toby" required>
+                        </div>
+                         
+                        <div class="ui-form-grupo">
+                            <label for="categoria" class="ui-label">Categoría del animal:</label>
+                            <select id="categoria" name="categoria" class="ui-select" required>
+                                <option value="">-- Seleccione una categoría --</option>
+                                <option value="perros">Perros</option>
+                                <option value="gatos">Gatos</option>
+                                <option value="caballos">Caballos</option>
+                                <option value="aves">Aves</option>
+                                <option value="bobinos">Bobinos</option>
+                                <option value="elefantes">Elefantes</option>
+                                <option value="fauna_silvestre">Fauna Silvestre</option>
+                                <option value="otros">Otros</option>
+                            </select>
+                        </div>
+
+                        <fieldset class="ui-fieldset">
+                            <legend>Nivel de urgencia médica:</legend>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgencia-alta" name="urgencia_medica" value="alta" required>
+                                <label for="urgencia-alta">Alta (Riesgo vital, heridas graves o atropellamiento)</label>
+                            </div>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgencia-media" name="urgencia_medica" value="media">
+                                <label for="urgencia-media">Media (Desnutrición, lesiones leves o infección visible)</label>
+                            </div>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgencia-baja" name="urgencia_medica" value="baja">
+                                <label for="urgencia-baja">Baja (Animal sano en situación de abandono)</label>
+                            </div>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgencia-grave" name="urgencia_medica" value="grave">
+                                <label for="urgencia-grave">Grave (Animal herido y abandono)</label>
+                            </div>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgencia-moderada" name="urgencia_medica" value="morerada">
+                                <label for="urgencia-moderada">Moderada (Animal en estado regular desidratado)</label>
+                            </div>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgencia-poca" name="urgencia_medica" value="poca">
+                                <label for="urgencia-poca">Poca (Animal poca herida en situación de abandono)</label>
+                            </div>
+
+                            <div class="ui-radio-opcion">
+                                <input type="radio" id="urgente-no" name="nivel-urgencia" value="no urgente">
+                                <label for="urgente-no">NO urgente (Animal se encuentra en buen estado en abandono)</label>
+                            </div>
+                        </fieldset>
+
+                        <div class="ui-form-grupo">
+                            <label for="descripcion-estado" class="ui-label">Descripción detallada del estado en que se encontró:</label>
+                            <textarea id="descripcion-estado" name="descripcion_estado" class="ui-textarea" rows="5" placeholder="Describa ubicación exacta, estado físico, comportamiento y observaciones relevantes..." required></textarea>
+                        </div>
+
+                        <div class="ui-form-acciones">
+                            <button type="submit" class="ui-btn ui-btn-primario">Registrar Rescate</button>
+                            <button type="reset" class="ui-btn ui-btn-secundario">Limpiar Campos</button>
+                        </div>
+                    </form>
+                </article>
+            
+        </div>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="contenedor">
+            <p>&copy; 2026 Sistema de Control de Rescate y Adopción - Universidad Técnica de Manabí.</p>
+            <p>Contacto: <a href="mailto:contacto@rescate-utm.edu.ec">contacto@rescate-utm.edu.ec</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
