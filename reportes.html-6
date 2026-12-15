@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de Rescates | Sistema de Control de Rescate y Adopción</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="contenedor header-contenido">
+            <div class="marca">
+                <img src="assets/img/logo-refugio.jpg" alt="Logo del Refugio" class="marca-logo" width="56" height="56">
+                <div>
+                    <h1 class="marca-titulo">Sistema de Control de Rescate y Adopción</h1>
+                    <p class="marca-subtitulo">Historial y seguimiento de casos registrados</p>
+                </div>
+            </div>
+
+            <nav aria-label="Menú principal">
+                <ul class="nav-lista">
+                    <li><a href="index.html" class="nav-enlace">Inicio (Dashboard)</a></li>
+                    <li><a href="reportar.html" class="nav-enlace">Reportar Rescate</a></li>
+                    <li><a href="rescates.html" class="nav-enlace activo" aria-current="page">Listado de Rescates</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-contenido">
+        <div class="contenedor">
+            <section class="seccion-bloque" aria-labelledby="titulo-listado">
+                <h2 id="titulo-listado" class="seccion-titulo">Casos Registrados en el Sistema</h2>
+                <p class="seccion-descripcion">A continuación se detallan los últimos rescates ingresados y su estado clínico actual.</p>
+
+                <article class="ui-card">
+                    <h3>Logo del Refugio</h3>
+                    <div class="ui-tabla-contenedor">
+                        <table class="ui-tabla">
+                            
+                            <caption>Registro oficial de animales rescatados</caption>
+                            <thead>
+                                <tr>
+                                    
+                                    <th scope="col">Código</th>
+                                    <th scope="col">Título / Nombre Provisional</th>
+                                    <th scope="col">Categoría</th>
+                                    <th scope="col">Urgencia Médica</th>
+                                    <th scope="col">Descripción del Estado</th>
+                                    <th scope="col">Estado Actual</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    
+                                    <td data-label="Código">RES-001</td>
+                                    <td data-label="Título / Nombre">Max (Rescate Parque Central)</td>
+                                    <td data-label="Categoría">Perros</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-alta">Alta</span></td>
+                                    <td data-label="Descripción">Fractura en pata trasera izquierda y deshidratación severa.</td>
+                                    <td data-label="Estado">En recuperación</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-002</td>
+                                    <td data-label="Título / Nombre">Luna (Camada Av. Reales Tamarindos)</td>
+                                    <td data-label="Categoría">Gatos</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-media">Media</span></td>
+                                    <td data-label="Descripción">Conjuntivitis leve y bajo peso al momento del hallazgo.</td>
+                                    <td data-label="Estado">Listo para adopción</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-003</td>
+                                    <td data-label="Título / Nombre">Zarigüeya juvenil (Jardín Botánico)</td>
+                                    <td data-label="Categoría">Fauna Silvestre</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-baja">Baja</span></td>
+                                    <td data-label="Descripción">Desorientada en zona urbana, sin lesiones físicas visibles.</td>
+                                    <td data-label="Estado">Reubicada en hábitat</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-004</td>
+                                    <td data-label="Título / Nombre">Zarigüeya juvenil (Jardín de Villamil Playas)</td>
+                                    <td data-label="Categoría">Caballos</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-grave">Grave</span></td>
+                                    <td data-label="Descripción">Desorientada en zona urbana, sin lesiones físicas visibles.</td>
+                                    <td data-label="Estado">Reubicada en hábitat</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-005</td>
+                                    <td data-label="Título / Nombre">Parque juvenil (Jardín de Bella Vista)</td>
+                                    <td data-label="Categoría">Aves</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-moderada">Moderada</span></td>
+                                    <td data-label="Descripción">Desorientada en zona urbana, abandonos en físicas visibles.</td>
+                                    <td data-label="Estado">Reubicada en hábitat aves</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-006</td>
+                                    <td data-label="Título / Nombre">Parque publico (En el centro de la ciudad)</td>
+                                    <td data-label="Categoría">Bobinos</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-poca">Poca</span></td>
+                                    <td data-label="Descripción">Desorientada en zona urbana, abandonos en físicas visibles.</td>
+                                    <td data-label="Estado">Reubicada en hábitat bobinos</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-007</td>
+                                    <td data-label="Título / Nombre">Parque de zologico turistico (Jardín parque zologico)</td>
+                                    <td data-label="Categoría">Elefantes</td>
+                                    <td data-label="Urgente"><span class="ui-badge ui-badge-urgente-no">Urgente no</span></td>
+                                    <td data-label="Descripción">Desorientada en zologico, se encuentra enfermo.</td>
+                                    <td data-label="Estado">Reubicada en hábitat elefantes</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código">RES-008</td>
+                                    <td data-label="Título / Nombre">Zarigüeya juvenil (Jardín de Villamil Playas)</td>
+                                    <td data-label="Categoría">Otros</td>
+                                    <td data-label="Urgencia"><span class="ui-badge ui-badge-otros">Otros</span></td>
+                                    <td data-label="Descripción">Cualquier tipos de animales</td>
+                                    <td data-label="Estado">Reubicada en hábitat animales</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="contenedor">
+            <p>&copy; 2026 Sistema de Control de Rescate y Adopción - Universidad Técnica de Manabí.</p>
+            <p>Contacto: <a href="mailto:contacto@rescate-utm.edu.ec">contacto@rescate-utm.edu.ec</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
