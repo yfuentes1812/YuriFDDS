@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Sistema de Control de Rescate y Adopción</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="header-principal">
+        <div class="contenedor header-contenido">
+            <div class="marca">
+                <img src="assets/img/logo-refugio.jpg" alt="Logo Refugio de animales" class="marca-logo" width="56" height="56">
+                <div>
+                    <h1 class="marca-titulo">Sistema de Control de Rescate y Adopción</h1>
+                    <p class="marca-subtitulo">Gestión y seguimiento integral de fauna rescatada</p>
+                </div>
+            </div>
+            <nav aria-label="Menú principal">
+                <ul class="nav-lista">
+                    <li><a href="index.html" class="nav-enlace activo" aria-current="page">Inicio (Dashboard)</a></li>
+                    <li><a href="reportar.html" class="nav-enlace">Reportar Rescate</a></li>
+                    <li><a href="rescates.html" class="nav-enlace">Listado de Rescates</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-contenido">
+        <div class="contenedor">
+            <section class="seccion-bloque ui-card" aria-labelledby="titulo-formulario">
+                <h2 id="titulo-formulario" class="seccion-titulo">Bienvenido al Panel de Control</h2>
+                <p class="seccion-descripcion">Plataforma institucional dedicada al registro oportuno, atención veterinaria y búsqueda de hogares responsables para animales en situación de vulnerabilidad.</p>
+                <a href="reportar.html" class="ui-btn ui-btn-primario">+ Registrar Nuevo Rescate</a>
+            </section>
+
+            <section class="seccion-bloque" aria-labelledby="titulo-resumen">
+                <h2 id="titulo-resumen" class="seccion-titulo">Resumen Operativo del Refugio</h2>
+                <p class="seccion-descripcion">Indicadores actualizados de atención y disponibilidad.</p>
+
+                <div class="dashboard-grid">
+                    <article class="ui-card">
+                        <h3 class="ui-card-titulo">Animales Rescatados este Mes</h3>
+                        <p class="ui-card-numero">40</p>
+                        <p>Casos ingresados entre caninos, felinos y fauna silvestre.</p>
+                    </article>
+
+                    <article class="ui-card">
+                        <h3 class="ui-card-titulo">En Atención Veterinaria</h3>
+                        <p class="ui-card-numero">25</p>
+                        <p>Animales bajo observación y tratamiento médico activo.</p>
+                    </article>
+
+                    <article class="ui-card">
+                        <h3 class="ui-card-titulo">Listos para Adopción</h3>
+                        <p class="ui-card-numero">30</p>
+                        <p>Animales recuperados, esterilizados y vacunados.</p>
+                    </article>
+
+                    <article class="ui-card">
+                      <h3 class="ui-card-titulo">Medicina farmauceticos de animales</h3>
+                      <p class="ui-card-numero">7 dias a la semana</p>
+                      <p>Animales tener sus resetas medicas.</p> 
+                  </article>
+
+                  <article class="ui-card">
+                    <h3 class="ui-card-titulo">Entrada de emergencias</h3>
+                    <p class="ui-card-numero">24/7</p>
+                    <p>Animales tener registro en el sistema.</p>
+                </article>
+
+                <article class="ui-card">
+                  <h3 class="ui-card-titulo">Consultorio veterinario</h3>
+                  <p class="ui-card-numero">Lunes a domingos</p>
+                  <p>Llamar a emergencia para atender de imediato a su mascota.</p>               
+              </article>
+
+              <article class="ui-card">
+                <h3 class="ui-card-titulo">Adopción animal</h3>
+                <p class="ui-card-numero">24 horas al dia</p>
+                <p>Tener registro de su mascota.</p>               
+            </article>
+
+            <article class="ui-card">
+              <h3 class="ui-card-titulo">Cirugias</h3>
+              <p class="ui-card-numero">24/7</p>
+              <p>Llamar al numero 0234569086 para apartar citas de Cirugias.</p>               
+          </article>
+             
+          <article class="ui-card">
+            <h3 class="ui-card-titulo">Buena atención a sus mascotas</h3>
+            <p class="ui-card-numero">100</p>
+            <p>Con Especialistas en atención de sus mascotas.</p>               
+        </article>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="contenedor">
+            <p>&copy; 2026 Sistema de Control de Rescate y Adopción - Universidad Técnica de Manabí.</p>
+            <p>Contacto: <a href="mailto:contacto@rescate-utm.edu.ec">contacto@rescate-utm.edu.ec</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
