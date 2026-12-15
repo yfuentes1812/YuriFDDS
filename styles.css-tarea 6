@@ -1,0 +1,482 @@
+/* =========================================================
+   1. VARIABLES DEL UI KIT (TOKENS DE DISEÑO)
+   ========================================================= */
+   :root {
+    --color-primario: #1b6b50;
+    --color-primario-hover: #14523d;
+    --color-secundario: #e9f5f0;
+    --color-fondo: #f4f7f6;
+    --color-superficie: #ffffff;
+    --color-texto: #1e293b;
+    --color-texto-suave: #64748b;
+    --color-borde: #cbd5e1;
+
+    /* Estados de urgencia */
+    --color-alta: #dc2626;
+    --color-alta-bg: #fee2e2;
+    --color-media: #d97706;
+    --color-media-bg: #fef3c7;
+    --color-baja: #059669;
+    --color-baja-bg: #d1fae5;
+
+    /* Espaciado y bordes */
+    --radio-borde: 10px;
+    --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.06);
+    --transicion: all 0.25s ease;
+}
+
+/* =========================================================
+   2. RESET Y BASE FLUIDA
+   ========================================================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+/* =========================================================
+   3. HEADER Y NAVEGACIÓN FLEXBOX (DESKTOP)
+   ========================================================= */
+.header-principal {
+    background-color: var(--color-primario);
+    color: #ffffff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.header-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.marca-logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ffffff;
+    padding: 3px;
+}
+
+.marca-titulo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.marca-subtitulo {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+/* Menú de navegación horizontal en escritorio */
+.nav-lista {
+    list-style: none;
+    display: flex;
+    gap: 0.75rem;
+}
+
+.nav-enlace {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: var(--transicion);
+}
+
+.nav-enlace:hover,
+.nav-enlace.activo {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================================
+   4. CONTENIDO PRINCIPAL Y GRILLA DEL DASHBOARD (CSS GRID)
+   ========================================================= */
+.main-contenido {
+    flex: 1;
+    padding: 2rem 0;
+}
+
+.seccion-bloque {
+    margin-bottom: 2rem;
+}
+
+.seccion-titulo {
+    font-size: 1.5rem;
+    color: var(--color-primario);
+    margin-bottom: 0.5rem;
+}
+
+.seccion-descripcion {
+    color: var(--color-texto-suave);
+    margin-bottom: 1.5rem;
+}
+
+/* Grid adaptable para las tarjetas del Dashboard */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* =========================================================
+   5. COMPONENTES DEL UI KIT (CARDS, BOTONES, BADGES)
+   ========================================================= */
+.ui-card {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    padding: 1.5rem;
+    box-shadow: var(--sombra-card);
+    transition: var(--transicion);
+}
+
+.ui-card:hover {
+    transform: translateY(-2px);
+}
+
+.ui-card-titulo {
+    font-size: 1.1rem;
+    color: var(--color-texto-suave);
+    margin-bottom: 0.5rem;
+}
+
+.ui-card-numero {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--color-primario);
+    margin-bottom: 0.25rem;
+}
+
+/* Botones del UI Kit */
+.ui-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1.4rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: var(--transicion);
+}
+
+.ui-btn-primario {
+    background-color: var(--color-primario);
+    color: #ffffff;
+}
+
+.ui-btn-primario:hover {
+    background-color: var(--color-primario-hover);
+}
+
+.ui-btn-secundario {
+    background-color: #e2e8f0;
+    color: var(--color-texto);
+}
+
+.ui-btn-secundario:hover {
+    background-color: #cbd5e1;
+}
+
+/* Insignias (Badges) de urgencia médica */
+.ui-badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.ui-badge-alta {
+    background-color: var(--color-alta-bg);
+    color: var(--color-alta);
+}
+
+.ui-badge-media {
+    background-color: var(--color-media-bg);
+    color: var(--color-media);
+}
+
+.ui-badge-baja {
+    background-color: var(--color-baja-bg);
+    color: var(--color-baja);
+}
+
+/* =========================================================
+   6. FORMULARIOS DEL UI KIT (reportar.html)
+   ========================================================= */
+.ui-form {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.ui-form-grupo {
+    margin-bottom: 1.25rem;
+}
+
+.ui-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.45rem;
+}
+
+.ui-input,
+.ui-select,
+.ui-textarea {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--color-texto);
+    background-color: #ffffff;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    transition: var(--transicion);
+}
+
+.ui-input:focus,
+.ui-select:focus,
+.ui-textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(27, 107, 80, 0.15);
+}
+
+.ui-fieldset {
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.ui-fieldset legend {
+    font-weight: 600;
+    padding: 0 0.5rem;
+}
+
+.ui-radio-opcion {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.ui-form-acciones {
+    display: flex;
+    gap: 0.75rem;
+}
+
+/* =========================================================
+   7. TABLAS RESPONSIVAS DENTRO DE CARDS (rescates.html)
+   ========================================================= */
+.ui-tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.ui-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.ui-tabla caption {
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-texto-suave);
+    margin-bottom: 0.75rem;
+}
+
+.ui-tabla th,
+.ui-tabla td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.ui-tabla thead th {
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    font-weight: 700;
+}
+
+.ui-tabla tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* =========================================================
+   8. FOOTER
+   ========================================================= */
+.footer-principal {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.footer-principal a {
+    color: #6ee7b7;
+    text-decoration: none;
+}
+
+/* =========================================================
+   9. MEDIA QUERIES - BREAKPOINTS ADAPTABLES
+   ========================================================= */
+/* Tablets (< 992px) */
+@media (max-width: 991px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Móviles (< 768px) - Requisito obligatorio de la guía */
+@media (max-width: 767px) {
+    /* Header y menú de navegación apilados verticalmente */
+    .header-contenido {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .marca {
+        flex-direction: column;
+    }
+
+    .nav-lista {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.4rem;
+    }
+
+    .nav-enlace {
+        display: block;
+        width: 100%;
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Dashboard en 1 sola columna */
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Formularios y botones al 100% del ancho sin scroll horizontal */
+    .ui-form {
+        max-width: 100%;
+    }
+
+    .ui-form-acciones {
+        flex-direction: column;
+    }
+
+    .ui-form-acciones .ui-btn {
+        width: 100%;
+    }
+
+    /* Tabla adaptada a tarjetas apiladas en móvil para evitar scroll horizontal */
+    .ui-tabla thead {
+        display: none;
+    }
+
+    .ui-tabla,
+    .ui-tabla tbody,
+    .ui-tabla tr,
+    .ui-tabla td {
+        display: block;
+        width: 100%;
+    }
+
+    .ui-tabla tr {
+        margin-bottom: 1rem;
+        border: 1px solid var(--color-borde);
+        border-radius: 8px;
+        padding: 0.5rem;
+        background-color: #ffffff;
+    }
+
+    .ui-tabla td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        text-align: right;
+        padding: 0.6rem 0.5rem;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .ui-tabla td:last-child {
+        border-bottom: none;
+    }
+
+    .ui-tabla td::before {
+        content: attr(data-label);
+        font-weight: 700;
+        color: var(--color-primario);
+        text-align: left;
+    }
+
+}
+/* COLORES DE URGENCIA */
+
+.ui-badge-grave {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.ui-badge-moderada {
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+.ui-badge-poca {
+    background-color: #fef9c3;
+    color: #ca8a04;
+}
+.ui-badge-urgente-no {
+   background-color: #d3bec8;
+   color: #0e8f39;
+}
+
+.ui-badge-otros {
+    background-color: #ab92cc;
+    color: #743dea;
+}
